@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sanghvi Infotech — Digital Marketing, AI Automation & Web Design Agency</title>
-  <meta name="description" content="Sanghvi Infotech helps businesses grow online with WhatsApp chatbots, Google Business Profile optimization, social media marketing, web design, and dedicated staff services.">
+  <title>Sanghvi Infotech | Next-Gen AI & Digital Growth Agency</title>
+  <meta name="description" content="Sanghvi Infotech empowers small startups and enterprise leaders with 360° Internet Profile & Page Optimization, AI Automations, WhatsApp Chatbots, and Business Growth Consultancy.">
   <meta name="keywords" content="Sanghvi Infotech, Digital Marketing Agency, AI Automations, WhatsApp Chatbots, Google Business Profile Optimization, Google Review Automation, Shopify Consultancy, Web Designing, Shared Staff Services">
-  <meta property="og:title" content="Sanghvi Infotech — Digital Marketing, AI Automation & Web Design Agency">
-  <meta property="og:description" content="We help businesses grow online with automation, better Google rankings, social media marketing, and expert consultancy.">
+  <meta property="og:title" content="Sanghvi Infotech | Next-Gen AI & Digital Growth Agency">
+  <meta property="og:description" content="Scale your brand across the internet with AI automations, #1 Google rankings, viral social media marketing, and expert consultancy.">
   <meta property="og:type" content="website">
   
   <!-- Favicon / Theme Color -->
@@ -17,17 +17,22 @@
   <!-- Stylesheets -->
   <link rel="stylesheet" href="styles/main.css">
   
-  <!-- Animation Libraries -->
+  <!-- Premium Animation Libraries via CDN -->
   <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.29/bundled/lenis.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
   <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
 </head>
 <body>
 
-  <!-- Subtle Background Accent -->
+  <!-- Ambient Glowing Orbs Background -->
   <div class="ambient-glow">
     <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+    <div class="glow-orb orb-3"></div>
   </div>
 
   <!-- Sticky Navigation Bar -->
@@ -39,11 +44,11 @@
       </a>
       <ul class="nav-links">
         <li><a href="#hero" class="active">Home</a></li>
-        <li><a href="#services">Services</a></li>
-        <li><a href="#simulators">Live Demos</a></li>
+        <li><a href="#services">Our 11 Pillars</a></li>
+        <li><a href="#simulators">Interactive AI Demo</a></li>
         <li><a href="#roi-calculator">ROI Estimator</a></li>
         <li><a href="#why-us">Why Us</a></li>
-        <li><a href="#audit" class="btn btn-primary" style="padding: 0.6rem 1.4rem;">Free Consultation</a></li>
+        <li><a href="#audit" class="btn btn-primary" style="padding: 0.6rem 1.4rem;">Get Free Growth Audit</a></li>
       </ul>
       <div style="display: flex; align-items: center; gap: 0.75rem;">
         <button class="theme-toggle-btn" onclick="toggleTheme()" title="Switch Light/Dark Mode" aria-label="Toggle Theme">
@@ -71,15 +76,15 @@
       </div>
       <ul class="mobile-nav-links">
         <li><a href="#hero" class="drawer-link">Home</a></li>
-        <li><a href="#services" class="drawer-link">Services</a></li>
-        <li><a href="#simulators" class="drawer-link">Live Demos</a></li>
+        <li><a href="#services" class="drawer-link">11 Growth Pillars</a></li>
+        <li><a href="#simulators" class="drawer-link">Live AI Simulators</a></li>
         <li><a href="#roi-calculator" class="drawer-link">ROI Calculator</a></li>
-        <li><a href="#why-us" class="drawer-link">Why Us</a></li>
-        <li><a href="#audit" class="drawer-link btn btn-primary" style="margin-top: 1rem; text-align: center;">Free Consultation</a></li>
+        <li><a href="#why-us" class="drawer-link">Why Choose Us</a></li>
+        <li><a href="#audit" class="drawer-link btn btn-primary" style="margin-top: 1rem; text-align: center;">Book Free Consultation</a></li>
       </ul>
     </div>
     <div style="padding-top: 2rem; border-top: 1px solid rgba(255,255,255,0.08); color: var(--text-muted); font-size: 0.85rem;">
-      <p>Need help right away?</p>
+      <p>Need urgent automation or staff?</p>
       <p style="color: var(--accent-cyan); font-weight: 600; margin-top: 0.25rem;">+91 90813-93737 (WhatsApp Available)</p>
     </div>
   </aside>
@@ -87,35 +92,128 @@
   <!-- Hero Section -->
   <section class="hero" id="hero">
     <div class="container hero-grid">
-      <div class="hero-content">
+      <div class="hero-content" data-aos="fade-up">
         <div class="badge">
-          <span>Digital Marketing &amp; AI Automation Agency</span>
+          <span class="badge-pulse"></span>
+          <span>Next-Gen Agency for Small Startups & Enterprises</span>
         </div>
         <h1>
-          Grow Your Business <br>
-          <span class="gradient-text">Online</span>
+          Scale Your Business & <br>
+          <span class="gradient-text typed-headline">Dominate The Internet</span>
         </h1>
         <p class="hero-subtitle">
-          We help businesses get found on Google, automate customer conversations on WhatsApp &amp; Instagram, build great websites, and run social media that actually brings in customers.
+          We supercharge your brand across every digital touchpoint—from <strong>#1 Google Profile Rankings</strong> & automated 5-star review acquisition to <strong>WhatsApp AI Chatbots</strong>, viral Social Media Marketing, and Shared Staff consultancy.
         </p>
         <div class="hero-actions">
           <a href="#audit" class="btn btn-primary">
-            <span>Get a Free Consultation</span>
+            <span>Claim Free 360° Profile Audit</span>
             <i data-lucide="arrow-right"></i>
           </a>
-          <a href="#services" class="btn btn-secondary">
-            <span>See What We Do</span>
+          <a href="#simulators" class="btn btn-secondary">
+            <i data-lucide="sparkles"></i>
+            <span>Try Interactive AI Demo</span>
           </a>
         </div>
-      </div>
-      <div class="hero-stats">
-        <div class="stat-item">
-          <h4>4.9 ★</h4>
-          <p>Google Rating</p>
+        <!-- Quick Verification & Social Hub Pills -->
+        <div style="display: flex; align-items: center; justify-content: center; gap: 0.85rem; flex-wrap: wrap; margin-top: 1.5rem;">
+          <a href="https://www.instagram.com/sanghvi_infotech?igsh=MWhxbGZ3OXAxYXpreA==" target="_blank" style="display: inline-flex; align-items: center; gap: 0.5rem; background: linear-gradient(135deg, rgba(168,85,247,0.15), rgba(244,63,94,0.15)); border: 1px solid rgba(244,63,94,0.35); padding: 0.5rem 1.1rem; border-radius: 50px; color: #fff; font-size: 0.85rem; font-weight: 600; text-decoration: none; transition: var(--transition);" onmouseover="this.style.transform='translateY(-2px)'; this.style.borderColor='#f43f5e';" onmouseout="this.style.transform='translateY(0)'; this.style.borderColor='rgba(244,63,94,0.35)';">
+            <i data-lucide="instagram" style="color: #f43f5e; width: 16px; height: 16px;"></i>
+            <span>Follow @sanghvi_infotech</span>
+          </a>
+          <a href="https://linktr.ee/sanghviinfotech" target="_blank" style="display: inline-flex; align-items: center; gap: 0.5rem; background: linear-gradient(135deg, rgba(57,224,155,0.15), rgba(30,35,48,0.25)); border: 1px solid rgba(57,224,155,0.35); padding: 0.5rem 1.1rem; border-radius: 50px; color: #fff; font-size: 0.85rem; font-weight: 600; text-decoration: none; transition: var(--transition);" onmouseover="this.style.transform='translateY(-2px)'; this.style.borderColor='#39E09B';" onmouseout="this.style.transform='translateY(0)'; this.style.borderColor='rgba(57,224,155,0.35)';">
+            <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="#39E09B"><path d="M13.736 5.853l4.005-4.117 2.325 2.38-4.2 4.005h5.908v3.305h-5.937l4.229 4.108-2.325 2.334-5.74-5.769v7.886h-3.32v-7.886l-5.74 5.769-2.325-2.334 4.229-4.108h-5.937v-3.305h5.908l-4.2-4.005 2.325-2.38 4.005 4.117v-5.853h3.32v5.853z"/></svg>
+            <span style="color: #39E09B; font-weight: 700;">Linktree Hub</span>
+          </a>
+          <a href="https://tr.ee/Ba6UN-3HVq" target="_blank" style="display: inline-flex; align-items: center; gap: 0.5rem; background: linear-gradient(135deg, rgba(245,158,11,0.15), rgba(217,119,6,0.15)); border: 1px solid rgba(245,158,11,0.35); padding: 0.5rem 1.1rem; border-radius: 50px; color: #fff; font-size: 0.85rem; font-weight: 600; text-decoration: none; transition: var(--transition);" onmouseover="this.style.transform='translateY(-2px)'; this.style.borderColor='#FBBF24';" onmouseout="this.style.transform='translateY(0)'; this.style.borderColor='rgba(245,158,11,0.35)';">
+            <i data-lucide="landmark" style="color: #FBBF24; width: 16px; height: 16px;"></i>
+            <span style="color: #FBBF24; font-weight: 700;">Verified Bank Details</span>
+          </a>
         </div>
-        <div class="stat-item">
-          <h4>Bhuj, Gujarat</h4>
-          <p>Based in India</p>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <h4>150+</h4>
+            <p>Brands Optimized</p>
+          </div>
+          <div class="stat-item">
+            <h4>4.9 ★</h4>
+            <p>Average Google Rating</p>
+          </div>
+          <div class="stat-item">
+            <h4>320%</h4>
+            <p>Average ROI Growth</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual" data-tilt data-tilt-max="6" data-tilt-speed="400" data-tilt-glare="true" data-tilt-max-glare="0.15">
+        <div class="hero-card-stack">
+          <!-- Main Hero Illustration embedded directly using SVG / High Tech UI -->
+          <div class="ai-command-center" style="background: linear-gradient(135deg, rgba(18,25,43,0.9), rgba(10,15,29,0.95)); border: 1px solid rgba(0,242,254,0.35); border-radius: 24px; padding: 2rem; box-shadow: 0 30px 80px rgba(0,0,0,0.8), 0 0 40px rgba(0,242,254,0.15);">
+            <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 1.5rem; border-bottom: 1px solid rgba(255,255,255,0.08); padding-bottom: 1rem;">
+              <div style="display: flex; align-items: center; gap: 0.75rem;">
+                <div style="width: 12px; height: 12px; border-radius: 50%; background: #f43f5e;"></div>
+                <div style="width: 12px; height: 12px; border-radius: 50%; background: #f59e0b;"></div>
+                <div style="width: 12px; height: 12px; border-radius: 50%; background: #10b981;"></div>
+                <span style="font-size: 0.82rem; color: var(--text-muted); font-weight: 600; margin-left: 0.5rem;">Sanghvi Infotech AI Command Center</span>
+              </div>
+              <span style="font-size: 0.78rem; background: rgba(16,185,129,0.15); color: #10b981; padding: 0.25rem 0.65rem; border-radius: 50px; font-weight: 700;">LIVE ACTIVE</span>
+            </div>
+
+            <!-- Mini Dashboard Cards -->
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1.25rem;">
+              <div class="mini-dash-card" style="background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); border-radius: 14px; padding: 1.2rem;">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+                  <span style="font-size: 0.8rem; color: var(--text-muted);">Google Profile Rank</span>
+                  <i data-lucide="award" style="color: #ffd700; width: 18px; height: 18px;"></i>
+                </div>
+                <div style="font-size: 1.8rem; font-weight: 800; color: #ffd700;">#1 Local</div>
+                <div style="font-size: 0.75rem; color: #10b981; margin-top: 0.25rem;">▲ +320% organic calls</div>
+              </div>
+
+              <div class="mini-dash-card" style="background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); border-radius: 14px; padding: 1.2rem;">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+                  <span style="font-size: 0.8rem; color: var(--text-muted);">WhatsApp AI Leads</span>
+                  <i data-lucide="message-circle" style="color: #10b981; width: 18px; height: 18px;"></i>
+                </div>
+                <div class="stat-val" style="font-size: 1.8rem; font-weight: 800; color: #fff;">1,428/mo</div>
+                <div style="font-size: 0.75rem; color: #00f2fe; margin-top: 0.25rem;">⚡ 0.2s instant response</div>
+              </div>
+            </div>
+
+            <div class="insta-banner" style="background: rgba(0,242,254,0.06); border: 1px solid rgba(0,242,254,0.2); border-radius: 14px; padding: 1rem 1.25rem; display: flex; align-items: center; justify-content: space-between;">
+              <div style="display: flex; align-items: center; gap: 0.85rem;">
+                <div style="width: 38px; height: 38px; border-radius: 10px; background: rgba(168,85,247,0.2); color: #a855f7; display: flex; align-items: center; justify-content: center;">
+                  <i data-lucide="instagram"></i>
+                </div>
+                <div>
+                  <div class="insta-title" style="font-size: 0.88rem; font-weight: 700; color: #fff;">Instagram DM Automations</div>
+                  <div style="font-size: 0.75rem; color: var(--text-muted);">Converting viral comments into sales</div>
+                </div>
+              </div>
+              <span style="background: #a855f7; color: #fff; font-size: 0.75rem; font-weight: 700; padding: 0.35rem 0.75rem; border-radius: 50px;">94% Conv.</span>
+            </div>
+          </div>
+
+          <!-- Floating Badges -->
+          <div class="floating-widget widget-top-right">
+            <div class="widget-icon" style="background: rgba(16, 185, 129, 0.15); color: #10b981;">
+              <i data-lucide="star"></i>
+            </div>
+            <div class="widget-text">
+              <h5>Google Review Automation</h5>
+              <p>★★★★★ Captured (+48 Reviews)</p>
+            </div>
+          </div>
+
+          <div class="floating-widget widget-bottom-left">
+            <div class="widget-icon" style="background: rgba(0, 242, 254, 0.15); color: var(--accent-cyan);">
+              <i data-lucide="trending-up"></i>
+            </div>
+            <div class="widget-text">
+              <h5>Business Growth Consultancy</h5>
+              <p>Scaling Revenue & Shared Staff</p>
+            </div>
+          </div>
         </div>
       </div>
     </div>
@@ -125,41 +223,41 @@
   <section class="section-padding" id="services">
     <div class="container">
       <div class="section-header gsap-fade">
-        <div class="badge">Our Services</div>
-        <h2>What We Do</h2>
-        <p>From getting your Google listing to #1, to building chatbots that handle customer inquiries around the clock — here's everything we offer.</p>
+        <div class="badge">The Sanghvi Infotech Advantage</div>
+        <h2>Our 11 Strategic Pillars of Growth</h2>
+        <p>Whether you're a small local business looking for local search dominance or an enterprise needing dedicated talent and AI automation, our 11 modular solutions cover your entire digital footprint.</p>
       </div>
 
       <!-- Interactive 4-Pillar Tabs -->
       <div class="service-tabs gsap-fade">
         <button class="tab-btn active" data-tab="ai-tab">
           <i data-lucide="bot"></i>
-          <span>Automation</span>
+          <span>1. AI & Automation Powerhouses (4)</span>
         </button>
         <button class="tab-btn" data-tab="dom-tab">
           <i data-lucide="globe"></i>
-          <span>Google &amp; Social</span>
+          <span>2. Profile & Search Dominance (2)</span>
         </button>
         <button class="tab-btn" data-tab="eco-tab">
           <i data-lucide="layout"></i>
-          <span>Design &amp; Web</span>
+          <span>3. Digital Ecosystems & Design (3)</span>
         </button>
         <button class="tab-btn" data-tab="scale-tab">
           <i data-lucide="users"></i>
-          <span>Staff &amp; Consulting</span>
+          <span>4. Strategic Scaling & Talent (2)</span>
         </button>
       </div>
 
       <!-- TAB 1: AI & Automation Powerhouses (4 Services) -->
       <div class="tab-pane active" id="ai-tab">
         <!-- Service 1: WhatsApp Chatbots -->
-        <div class="service-card">
+        <div class="service-card" data-tilt data-tilt-max="4">
           <div>
             <div class="card-icon-wrapper">
               <i data-lucide="message-square"></i>
             </div>
             <h3>WhatsApp Chatbots</h3>
-            <p>We set up smart chatbots on WhatsApp that answer questions, book appointments, and capture leads for you — even when you're asleep.</p>
+            <p>Turn the world's most popular messaging app into your 24/7 autonomous sales and customer support agent. Answer FAQs, book appointments, and process orders instantly.</p>
             <ul class="service-features">
               <li><i data-lucide="check-circle-2"></i> 24/7 instant lead response & qualification</li>
               <li><i data-lucide="check-circle-2"></i> Automated appointment reminders & confirmations</li>
@@ -173,13 +271,13 @@
         </div>
 
         <!-- Service 2: Instagram DMs & Comment Automations -->
-        <div class="service-card">
+        <div class="service-card" data-tilt data-tilt-max="4">
           <div>
             <div class="card-icon-wrapper" style="color: #a855f7; background: rgba(168, 85, 247, 0.1); border-color: rgba(168, 85, 247, 0.25);">
               <i data-lucide="instagram"></i>
             </div>
             <h3>Instagram DMs & Comment Automations</h3>
-            <p>When someone comments on your Instagram post, our system automatically sends them a DM with your product link or discount code. No manual work needed.</p>
+            <p>Never miss a potential customer on social media. Automatically reply to post comments with personalized direct messages, product links, and discount codes instantly.</p>
             <ul class="service-features">
               <li><i data-lucide="check-circle-2"></i> Keyword-triggered comment-to-DM funnels</li>
               <li><i data-lucide="check-circle-2"></i> Automated Story mention gratitude & coupon delivery</li>
@@ -199,13 +297,13 @@
         </div>
 
         <!-- Service 3: AI Catalogue -->
-        <div class="service-card">
+        <div class="service-card" data-tilt data-tilt-max="4">
           <div>
             <div class="card-icon-wrapper" style="color: #00e676; background: rgba(0, 230, 118, 0.1); border-color: rgba(0, 230, 118, 0.25);">
               <i data-lucide="cpu"></i>
             </div>
             <h3>AI Catalogue</h3>
-            <p>Turn your product PDFs into smart digital catalogues that suggest relevant items, sync with your inventory, and let customers order via WhatsApp.</p>
+            <p>Replace static PDFs with smart, AI-powered interactive digital product catalogs. Our AI dynamically suggests relevant products, bundles, and specifications based on buyer behavior.</p>
             <ul class="service-features">
               <li><i data-lucide="check-circle-2"></i> Dynamic product recommendations & search filtering</li>
               <li><i data-lucide="check-circle-2"></i> Real-time inventory & pricing sync</li>
@@ -219,13 +317,13 @@
         </div>
 
         <!-- Service 4: Google Review Automation -->
-        <div class="service-card">
+        <div class="service-card" data-tilt data-tilt-max="4">
           <div>
             <div class="card-icon-wrapper" style="color: #f59e0b; background: rgba(245, 158, 11, 0.1); border-color: rgba(245, 158, 11, 0.25);">
               <i data-lucide="star"></i>
             </div>
             <h3>Google Review Automation</h3>
-            <p>Happy customers get an automatic review request. Unhappy ones get routed to your team privately — so you build a strong Google rating without awkward follow-ups.</p>
+            <p>Build an unshakeable 5-star reputation on autopilot. Our smart automation triggers timely feedback requests via SMS and WhatsApp to happy customers while privately intercepting negative feedback.</p>
             <ul class="service-features">
               <li><i data-lucide="check-circle-2"></i> Automated post-service review campaigns</li>
               <li><i data-lucide="check-circle-2"></i> Smart feedback routing (5★ public / 1-3★ private)</li>
@@ -242,13 +340,13 @@
       <!-- TAB 2: Profile & Search Dominance (2 Services) -->
       <div class="tab-pane" id="dom-tab">
         <!-- Service 5: Google Business Profile Optimization -->
-        <div class="service-card">
+        <div class="service-card" data-tilt data-tilt-max="4">
           <div>
             <div class="card-icon-wrapper" style="color: #4facfe; background: rgba(79, 172, 254, 0.1); border-color: rgba(79, 172, 254, 0.25);">
               <i data-lucide="map-pin"></i>
             </div>
             <h3>Google Business Profile Optimization</h3>
-            <p>We get your business to show up first when people search on Google Maps. More visibility means more calls, more visits, and more customers walking through your door.</p>
+            <p>Dominating Google Maps & Local 3-Pack is the #1 driver of high-intent phone calls and store visits. We optimize every pixel: categories, citations, geo-tagged photos, and weekly updates.</p>
             <ul class="service-features">
               <li><i data-lucide="check-circle-2"></i> Local Map Pack #1 ranking strategies</li>
               <li><i data-lucide="check-circle-2"></i> High-converting Q&A, products, & services setup</li>
@@ -262,13 +360,13 @@
         </div>
 
         <!-- Service 6: Social Media Marketing -->
-        <div class="service-card">
+        <div class="service-card" data-tilt data-tilt-max="4">
           <div>
             <div class="card-icon-wrapper" style="color: #f43f5e; background: rgba(244, 63, 94, 0.1); border-color: rgba(244, 63, 94, 0.25);">
               <i data-lucide="share-2"></i>
             </div>
             <h3>Social Media Marketing</h3>
-            <p>We handle your social media from content planning and Reels production to running paid ad campaigns on Facebook and Instagram that actually bring in business.</p>
+            <p>From viral organic short-form Reels and LinkedIn authority building to hyper-targeted paid ad campaigns on Facebook, Instagram, and TikTok—we turn social attention into measurable revenue.</p>
             <ul class="service-features">
               <li><i data-lucide="check-circle-2"></i> Content calendar planning & viral video production</li>
               <li><i data-lucide="check-circle-2"></i> High-ROAS paid advertising campaigns</li>
@@ -285,13 +383,13 @@
       <!-- TAB 3: Digital Ecosystems & Design (3 Services) -->
       <div class="tab-pane" id="eco-tab">
         <!-- Service 7: Web Designing -->
-        <div class="service-card">
+        <div class="service-card" data-tilt data-tilt-max="4">
           <div>
             <div class="card-icon-wrapper">
               <i data-lucide="monitor"></i>
             </div>
             <h3>Web Designing</h3>
-            <p>We build clean, fast websites that look great on every device and are designed to turn visitors into paying customers.</p>
+            <p>First impressions dictate conversions. We craft bespoke, ultra-fast, visually stunning glassmorphic and modern websites engineered specifically to turn visitors into booked clients.</p>
             <ul class="service-features">
               <li><i data-lucide="check-circle-2"></i> Custom UI/UX design tailored to your exact brand</li>
               <li><i data-lucide="check-circle-2"></i> Lightning-fast 100/100 PageSpeed optimization</li>
@@ -305,13 +403,13 @@
         </div>
 
         <!-- Service 8: Shopify Consultancy -->
-        <div class="service-card">
+        <div class="service-card" data-tilt data-tilt-max="4">
           <div>
             <div class="card-icon-wrapper" style="color: #10b981; background: rgba(16, 185, 129, 0.1); border-color: rgba(16, 185, 129, 0.25);">
               <i data-lucide="shopping-bag"></i>
             </div>
             <h3>Shopify Consultancy</h3>
-            <p>Whether you're starting your first online store or scaling an existing one, we handle everything from theme setup and customization to checkout optimization.</p>
+            <p>Whether you're launching your first D2C brand or scaling a multi-million dollar e-commerce store, our end-to-end Shopify consultancy ensures high conversion rates, fast checkout, and custom apps.</p>
             <ul class="service-features">
               <li><i data-lucide="check-circle-2"></i> Theme customization & custom liquid coding</li>
               <li><i data-lucide="check-circle-2"></i> Conversion Rate Optimization (CRO) audits</li>
@@ -325,13 +423,13 @@
         </div>
 
         <!-- Service 9: Print Media Designing -->
-        <div class="service-card">
+        <div class="service-card" data-tilt data-tilt-max="4">
           <div>
             <div class="card-icon-wrapper" style="color: #f59e0b; background: rgba(245, 158, 11, 0.1); border-color: rgba(245, 158, 11, 0.25);">
               <i data-lucide="printer"></i>
             </div>
             <h3>Print Media Designing</h3>
-            <p>Business cards, brochures, packaging, banners — we design all your print materials to match your digital brand and make a strong impression offline too.</p>
+            <p>Digital dominance supported by tangible luxury collateral. We design high-impact brochures, product packaging, corporate business cards, banners, and offline marketing collateral.</p>
             <ul class="service-features">
               <li><i data-lucide="check-circle-2"></i> Complete corporate brand identity & style guides</li>
               <li><i data-lucide="check-circle-2"></i> High-resolution print-ready brochure & flyer layouts</li>
@@ -348,13 +446,13 @@
       <!-- TAB 4: Strategic Scaling & Talent (2 Services) -->
       <div class="tab-pane" id="scale-tab">
         <!-- Service 10: Business Growth Consultancy -->
-        <div class="service-card">
+        <div class="service-card" data-tilt data-tilt-max="4">
           <div>
             <div class="card-icon-wrapper" style="color: #a855f7; background: rgba(168, 85, 247, 0.1); border-color: rgba(168, 85, 247, 0.25);">
               <i data-lucide="briefcase"></i>
             </div>
             <h3>Business Growth Consultancy</h3>
-            <p>We work directly with business owners to find what's not working, fix it, and build a clear plan to grow revenue — no fluff, just practical strategy.</p>
+            <p>We partner with ambitious founders and executive teams to identify market gaps, optimize digital funnels, streamline operational costs, and build data-driven roadmaps to scale revenue 10x.</p>
             <ul class="service-features">
               <li><i data-lucide="check-circle-2"></i> 360° market gap & competitive positioning analysis</li>
               <li><i data-lucide="check-circle-2"></i> Unit economics & Customer Acquisition Cost (CAC) reduction</li>
@@ -368,13 +466,13 @@
         </div>
 
         <!-- Service 11: Shared Staff Services -->
-        <div class="service-card">
+        <div class="service-card" data-tilt data-tilt-max="4">
           <div>
             <div class="card-icon-wrapper" style="color: #00f2fe; background: rgba(0, 242, 254, 0.1); border-color: rgba(0, 242, 254, 0.25);">
               <i data-lucide="users-2"></i>
             </div>
             <h3>Shared Staff Services</h3>
-            <p>Need a developer, designer, or marketing person but can't justify a full-time hire? We provide dedicated staff on flexible monthly plans.</p>
+            <p>Access top 1% global technical and creative talent without the crushing overhead of full-time recruitment. Hire dedicated developers, SEO specialists, UI/UX designers, and AI engineers on demand.</p>
             <ul class="service-features">
               <li><i data-lucide="check-circle-2"></i> Dedicated full-stack developers & AI automation engineers</li>
               <li><i data-lucide="check-circle-2"></i> Dedicated social media managers & graphic designers</li>
@@ -394,9 +492,17 @@
   <section class="section-padding simulators-section" id="simulators">
     <div class="container">
       <div class="section-header gsap-fade">
-        <div class="badge">Try It Yourself</div>
-        <h2>See How It Works</h2>
-        <p>Chat with our WhatsApp bot or drag the slider to see how Google Profile optimization changes your ranking — right here on the page.</p>
+        <div class="badge">Experience The Magic Live</div>
+        <h2>Interactive AI & Ranking Simulators</h2>
+        <p>Don't just take our word for it. Test our live interactive engines below to see exactly how Sanghvi Infotech automates conversations and skyrockets your Google rankings.</p>
+      </div>
+
+      <div class="sim-scroll-header gsap-fade">
+        <span class="scroll-badge"><i data-lucide="arrow-left-right"></i> Scrollable Between Interactive Engines</span>
+        <div class="sim-nav-buttons">
+          <button onclick="scrollSimulator(-1)" aria-label="Scroll Left" class="sim-scroll-btn"><i data-lucide="chevron-left"></i></button>
+          <button onclick="scrollSimulator(1)" aria-label="Scroll Right" class="sim-scroll-btn"><i data-lucide="chevron-right"></i></button>
+        </div>
       </div>
 
       <div class="simulators-grid" id="simulatorsGrid">
@@ -489,9 +595,9 @@
   <section class="section-padding" id="roi-calculator">
     <div class="container">
       <div class="section-header gsap-fade">
-        <div class="badge">Quick Estimate</div>
-        <h2>Estimate Your Results</h2>
-        <p>Pick your company size and the services you're interested in. We'll give you a rough idea of what to expect.</p>
+        <div class="badge">Data-Driven Growth Estimator</div>
+        <h2>Calculate Your Estimated ROI & Hours Saved</h2>
+        <p>Select your company scale and check off the Sanghvi Infotech services you need. Our algorithm instantly calculates your expected monthly lead uplift and administrative hours saved.</p>
       </div>
 
       <div class="roi-calculator-box gsap-fade">
@@ -553,7 +659,7 @@
               <div class="label">Saved Each Month by Automation</div>
             </div>
             <a href="#audit" class="btn btn-primary" style="margin-top: 2rem; width: 100%;">
-              <span>Get Started</span>
+              <span>Lock In This Growth Plan</span>
               <i data-lucide="arrow-right"></i>
             </a>
           </div>
@@ -566,9 +672,9 @@
   <section class="section-padding" id="why-us" style="background: rgba(13, 19, 34, 0.4);">
     <div class="container">
       <div class="section-header gsap-fade">
-        <div class="badge">Why Us</div>
-        <h2>Why Businesses Trust Us</h2>
-        <p>We're a small team that cares about results. Here's what makes working with us different.</p>
+        <div class="badge">Why Small & Big Companies Choose Us</div>
+        <h2>Engineered for Market Leadership</h2>
+        <p>We combine deep human consultancy with bleeding-edge AI automations so your business never stops scaling, 24 hours a day, 365 days a year.</p>
       </div>
 
       <div class="benefits-grid gsap-fade">
@@ -576,24 +682,24 @@
           <div style="width: 50px; height: 50px; border-radius: 12px; background: rgba(0, 242, 254, 0.1); color: var(--accent-cyan); display: flex; align-items: center; justify-content: center; font-size: 1.4rem;">
             <i data-lucide="shield-check"></i>
           </div>
-          <h4>Everything Under One Roof</h4>
-          <p>Google listing, website, social media, print materials, automation — you don't need five different agencies. We handle all of it.</p>
+          <h4>360° Internet Coverage</h4>
+          <p>We don't leave any gaps. From your Google Maps listing and customer reviews to WhatsApp automation, Shopify checkout, and print flyers—we harmonize your entire brand.</p>
         </div>
 
         <div class="benefit-item">
           <div style="width: 50px; height: 50px; border-radius: 12px; background: rgba(168, 85, 247, 0.1); color: #a855f7; display: flex; align-items: center; justify-content: center; font-size: 1.4rem;">
             <i data-lucide="zap"></i>
           </div>
-          <h4>Simple or Complex — We Do Both</h4>
-          <p>Need a quick chatbot setup? Done. Need custom Shopify coding or a complex website build? We handle that too.</p>
+          <h4>No Code / High Code Mastery</h4>
+          <p>Need instant turn-key WhatsApp chatbots? Or custom Liquid coding for your Shopify e-commerce enterprise? Our team executes both seamlessly with zero downtime.</p>
         </div>
 
         <div class="benefit-item">
           <div style="width: 50px; height: 50px; border-radius: 12px; background: rgba(16, 185, 129, 0.1); color: #10b981; display: flex; align-items: center; justify-content: center; font-size: 1.4rem;">
             <i data-lucide="users"></i>
           </div>
-          <h4>Hire Our People, Not Agencies</h4>
-          <p>Need a developer or designer for a few months? We provide dedicated team members on flexible plans — no long-term contracts required.</p>
+          <h4>Dedicated Shared Staff</h4>
+          <p>Scale up or down instantly. Access elite full-stack developers, AI engineers, and print/web designers on demand without HR recruitment headaches.</p>
         </div>
       </div>
     </div>
@@ -605,9 +711,9 @@
       <div class="audit-card gsap-fade">
         <div class="audit-grid">
           <div class="audit-info">
-            <div class="badge">Free Consultation</div>
-            <h2>Let's Talk About Your Business</h2>
-            <p>Tell us a bit about your business and we'll put together a clear, honest assessment of where you stand online and what we'd recommend — no pressure, no sales pitch.</p>
+            <div class="badge">Limited Monthly Slots Available</div>
+            <h2>Claim Your Free 360° Profile & Page Audit</h2>
+            <p>Our senior growth strategists will inspect your website, Google Business Profile, and social channels, delivering a custom step-by-step roadmap to double your internet conversions.</p>
             
             <ul class="audit-highlights">
               <li>
@@ -650,7 +756,7 @@
               <div class="form-group">
                 <label for="clientService">Primary Service of Interest *</label>
                 <select id="clientService" class="form-control" required>
-                  <option value="">-- What are you looking for? --</option>
+                  <option value="">-- Select Primary Growth Goal --</option>
                   <option value="WhatsApp & Instagram Automations">WhatsApp & Instagram DMs & Comment Automations</option>
                   <option value="Google Business Profile & Review Automation">Google Business Profile Optimization & Review Automation</option>
                   <option value="AI Catalogue">AI Catalogue Setup & Interactive Product Displays</option>
@@ -662,7 +768,7 @@
               </div>
 
               <button type="submit" class="btn btn-primary form-submit-btn">
-                <span>Send &amp; Connect on WhatsApp</span>
+                <span>Claim Free Audit & Connect on WhatsApp</span>
                 <i data-lucide="send"></i>
               </button>
             </form>
@@ -681,7 +787,7 @@
             <div class="logo-icon" aria-label="Sanghvi Infotech Logo"></div>
             <div>Sanghvi <span>Infotech</span></div>
           </a>
-          <p>A digital marketing and automation agency based in Bhuj, Gujarat. We help businesses get found online, talk to customers smarter, and grow steadily.</p>
+          <p>The premier startup and enterprise agency dedicated to 360° profile optimization, next-generation AI automations, and scalable digital engineering across the internet.</p>
           <div style="margin-bottom: 1.5rem; font-size: 0.88rem; color: var(--text-muted); line-height: 1.6;">
             <div style="display: flex; align-items: flex-start; gap: 0.6rem; margin-bottom: 0.5rem;">
               <i data-lucide="map-pin" style="color: var(--accent-cyan); width: 18px; height: 18px; flex-shrink: 0; margin-top: 3px;"></i>
@@ -771,7 +877,7 @@
       </div>
 
       <div class="footer-bottom">
-        <div>&copy; 2026 Sanghvi Infotech. All rights reserved.</div>
+        <div>&copy; 2026 Sanghvi Infotech. All Rights Reserved. Engineered with precision.</div>
         <div style="display: flex; gap: 1.5rem;">
           <a href="#" style="color: var(--text-dim); text-decoration: none;">Privacy Policy</a>
           <a href="#" style="color: var(--text-dim); text-decoration: none;">Terms of Service</a>
@@ -789,7 +895,7 @@
       </div>
       <h3 style="font-size: 1.8rem; margin-bottom: 0.75rem;">Audit Request Submitted!</h3>
       <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 1.75rem;">
-        Thanks <strong id="modalClientName"></strong>! We've received your request and will get back to you shortly. You can also message us directly on WhatsApp:
+        Thank you <strong id="modalClientName"></strong>. Our growth team is preparing your custom 360° internet profile audit right now. You can also open an instant WhatsApp chat with our team using the button below!
       </p>
       <div style="display: flex; flex-direction: column; gap: 0.85rem;">
         <a href="#" id="whatsappRedirectBtn" target="_blank" class="btn btn-primary" style="background: linear-gradient(135deg, #10b981, #059669); color: #fff;">
