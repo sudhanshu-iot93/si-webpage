@@ -69,43 +69,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   }
 
-  // 3. Initialize Typed.js on Hero Section
-  if (typeof Typed !== 'undefined') {
-    const headlineElement = document.querySelector('.typed-headline');
-    if (headlineElement) {
-      new Typed(headlineElement, {
-        strings: [
-          'Dominate The Internet',
-          'Automate WhatsApp & IG',
-          'Rank #1 on Google Maps',
-          'Scale With Shared Staff',
-          'Build High-Converting Sites'
-        ],
-        typeSpeed: 45,
-        backSpeed: 30,
-        backDelay: 2500,
-        loop: true,
-        showCursor: true,
-        cursorChar: '|'
-      });
-    }
-  }
-
-  // 4. Initialize Vanilla-Tilt on 3D Glassmorphism Cards
-  if (typeof VanillaTilt !== 'undefined') {
-    const tiltElements = document.querySelectorAll('[data-tilt]');
-    if (tiltElements.length > 0) {
-      VanillaTilt.init(tiltElements, {
-        max: 8,
-        speed: 400,
-        glare: true,
-        'max-glare': 0.15,
-        scale: 1.02
-      });
-    }
-  }
-
-  // 5. GSAP Scroll Animations
+  // 3. GSAP Scroll Animations
   if (typeof gsap !== 'undefined') {
     gsap.utils.toArray('.gsap-fade').forEach((element) => {
       gsap.fromTo(element, 
@@ -314,7 +278,6 @@ const reviewFeeds = [
   { rank: 1, stars: "★★★★★", count: "(520 Reviews)", text: "🏆 #1 IN LOCAL MAP PACK! Maximum store visits, calls, and market dominance!", feed: "🎉 Complete dominance achieved! Over 500 verified 5-star Google reviews!" }
 ];
 
-let hasConfettiFired = false;
 
 function updateGbpSimulator(sliderValue) {
   const rankCard = document.getElementById('rankDisplayCard');
@@ -331,31 +294,18 @@ function updateGbpSimulator(sliderValue) {
   if (val >= 85) {
     state = reviewFeeds[4];
     rankCard.classList.add('rank-1');
-    if (!hasConfettiFired && typeof confetti !== 'undefined') {
-      hasConfettiFired = true;
-      confetti({
-        particleCount: 100,
-        spread: 70,
-        origin: { y: 0.6 },
-        colors: ['#00f2fe', '#4facfe', '#ffd700', '#10b981']
-      });
-    }
   } else if (val >= 65) {
     state = reviewFeeds[3];
     rankCard.classList.remove('rank-1');
-    hasConfettiFired = false;
   } else if (val >= 45) {
     state = reviewFeeds[2];
     rankCard.classList.remove('rank-1');
-    hasConfettiFired = false;
   } else if (val >= 25) {
     state = reviewFeeds[1];
     rankCard.classList.remove('rank-1');
-    hasConfettiFired = false;
   } else {
     state = reviewFeeds[0];
     rankCard.classList.remove('rank-1');
-    hasConfettiFired = false;
   }
 
   gbpRankNum.innerText = `#${state.rank}`;
@@ -453,19 +403,10 @@ async function handleAuditSubmit(event) {
     whatsappRedirectBtn.setAttribute('href', whatsappUrl);
   }
 
-  // Show Modal & trigger celebratory confetti
+  // Show Modal
   const successModal = document.getElementById('successModal');
   if (successModal) {
     successModal.classList.add('active');
-  }
-
-  if (typeof confetti !== 'undefined') {
-    confetti({
-      particleCount: 150,
-      spread: 90,
-      origin: { y: 0.5 },
-      colors: ['#00f2fe', '#4facfe', '#10b981', '#a855f7']
-    });
   }
 }
 
@@ -476,36 +417,5 @@ function closeModal() {
   }
 }
 
-/* ==========================================================================
-   SIMULATOR HORIZONTAL SCROLL CONTROLS & WHEEL TRANSLATION
-   ========================================================================== */
-function scrollSimulator(direction) {
-  const grid = document.getElementById('simulatorsGrid');
-  if (grid) {
-    const scrollAmount = Math.max(grid.clientWidth * 0.85, 540);
-    grid.scrollBy({
-      left: direction * scrollAmount,
-      behavior: 'smooth'
-    });
-  }
-}
 
-document.addEventListener('DOMContentLoaded', () => {
-  const horizontalScrollBoxes = document.querySelectorAll('.simulators-grid, .chat-prompts');
-  horizontalScrollBoxes.forEach(box => {
-    box.addEventListener('wheel', (e) => {
-      if (box.scrollWidth > box.clientWidth && Math.abs(e.deltaY) > Math.abs(e.deltaX)) {
-        // Only intercept if we aren't already at the edge pushing further
-        const atLeftEdge = box.scrollLeft <= 0 && e.deltaY < 0;
-        const atRightEdge = box.scrollLeft + box.clientWidth >= box.scrollWidth && e.deltaY > 0;
-        if (!atLeftEdge && !atRightEdge) {
-          e.preventDefault();
-          box.scrollBy({
-            left: e.deltaY * 1.5,
-            behavior: 'auto'
-          });
-        }
-      }
-    }, { passive: false });
-  });
-});
+
