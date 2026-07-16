@@ -497,7 +497,15 @@
         <p>Don't just take our word for it. Test our live interactive engines below to see exactly how Sanghvi Infotech automates conversations and skyrockets your Google rankings.</p>
       </div>
 
-      <div class="simulators-grid">
+      <div class="sim-scroll-header gsap-fade">
+        <span class="scroll-badge"><i data-lucide="arrow-left-right"></i> Scrollable Between Interactive Engines</span>
+        <div class="sim-nav-buttons">
+          <button onclick="scrollSimulator(-1)" aria-label="Scroll Left" class="sim-scroll-btn"><i data-lucide="chevron-left"></i></button>
+          <button onclick="scrollSimulator(1)" aria-label="Scroll Right" class="sim-scroll-btn"><i data-lucide="chevron-right"></i></button>
+        </div>
+      </div>
+
+      <div class="simulators-grid" id="simulatorsGrid">
         <!-- Simulator 1: WhatsApp / IG Chatbot Playground -->
         <div class="sim-box gsap-fade">
           <div class="sim-box-header">

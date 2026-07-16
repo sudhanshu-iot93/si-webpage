@@ -764,14 +764,105 @@ h1, h2, h3, h4, h5, h6 {
   border-bottom: 1px solid var(--glass-border);
 }
 
+.sim-scroll-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+  padding: 0.65rem 1.25rem;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--glass-border);
+  border-radius: 50px;
+  backdrop-filter: blur(10px);
+}
+
+.sim-scroll-header .scroll-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--accent-orange);
+}
+
+.sim-nav-buttons {
+  display: flex;
+  gap: 0.6rem;
+}
+
+.sim-scroll-btn {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid var(--glass-border);
+  border-radius: 50%;
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-main);
+  cursor: pointer;
+  transition: var(--transition);
+  outline: none;
+}
+
+.sim-scroll-btn:hover {
+  background: var(--accent-orange);
+  color: #ffffff;
+  transform: scale(1.1);
+}
+
+[data-theme="light"] .sim-scroll-header {
+  background: rgba(15, 23, 42, 0.04);
+  border-color: rgba(15, 23, 42, 0.1);
+}
+
+[data-theme="light"] .sim-scroll-btn {
+  background: rgba(15, 23, 42, 0.06);
+  border-color: rgba(15, 23, 42, 0.12);
+  color: #0f172a;
+}
+
+[data-theme="light"] .sim-scroll-btn:hover {
+  background: var(--accent-orange);
+  color: #ffffff;
+}
+
 .simulators-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 3rem;
-  margin-bottom: 4rem;
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  gap: 2.5rem;
+  padding-bottom: 2rem;
+  margin-bottom: 3.5rem;
+  scrollbar-width: thin;
+  scrollbar-color: var(--accent-orange) rgba(255, 255, 255, 0.08);
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+}
+
+.simulators-grid::-webkit-scrollbar {
+  height: 8px;
+}
+
+.simulators-grid::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 10px;
+}
+
+.simulators-grid::-webkit-scrollbar-thumb {
+  background: var(--accent-orange);
+  border-radius: 10px;
+}
+
+[data-theme="light"] .simulators-grid::-webkit-scrollbar-track {
+  background: rgba(15, 23, 42, 0.06);
 }
 
 .sim-box {
+  flex: 0 0 calc(50% - 1.25rem);
+  min-width: 520px;
+  max-width: 760px;
+  scroll-snap-align: start;
   background: rgba(15, 23, 42, 0.75);
   border: 1px solid var(--glass-border);
   border-radius: 24px;
@@ -780,6 +871,7 @@ h1, h2, h3, h4, h5, h6 {
   box-shadow: var(--glass-shadow);
   display: flex;
   flex-direction: column;
+  overscroll-behavior-y: auto;
 }
 
 .sim-box-header {
@@ -906,8 +998,22 @@ h1, h2, h3, h4, h5, h6 {
   display: flex;
   gap: 0.5rem;
   overflow-x: auto;
-  scrollbar-width: none;
+  scrollbar-width: thin;
+  scrollbar-color: var(--accent-orange) rgba(255, 255, 255, 0.05);
   touch-action: pan-y;
+}
+
+.chat-prompts::-webkit-scrollbar {
+  height: 5px;
+}
+
+.chat-prompts::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.chat-prompts::-webkit-scrollbar-thumb {
+  background: var(--accent-orange);
+  border-radius: 10px;
 }
 
 .prompt-chip {

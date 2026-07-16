@@ -475,3 +475,37 @@ function closeModal() {
     successModal.classList.remove('active');
   }
 }
+
+/* ==========================================================================
+   SIMULATOR HORIZONTAL SCROLL CONTROLS & WHEEL TRANSLATION
+   ========================================================================== */
+function scrollSimulator(direction) {
+  const grid = document.getElementById('simulatorsGrid');
+  if (grid) {
+    const scrollAmount = Math.max(grid.clientWidth * 0.85, 540);
+    grid.scrollBy({
+      left: direction * scrollAmount,
+      behavior: 'smooth'
+    });
+  }
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+  const horizontalScrollBoxes = document.querySelectorAll('.simulators-grid, .chat-prompts');
+  horizontalScrollBoxes.forEach(box => {
+    box.addEventListener('wheel', (e) => {
+      if (box.scrollWidth > box.clientWidth && Math.abs(e.deltaY) > Math.abs(e.deltaX)) {
+        // Only intercept if we aren't already at the edge pushing further
+        const atLeftEdge = box.scrollLeft <= 0 && e.deltaY < 0;
+        const atRightEdge = box.scrollLeft + box.clientWidth >= box.scrollWidth && e.deltaY > 0;
+        if (!atLeftEdge && !atRightEdge) {
+          e.preventDefault();
+          box.scrollBy({
+            left: e.deltaY * 1.5,
+            behavior: 'auto'
+          });
+        }
+      }
+    }, { passive: false });
+  });
+});
