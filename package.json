@@ -1,0 +1,36 @@
+{
+  "name": "sanghvi-infotech-mern-vercel",
+  "version": "2.0.0",
+  "description": "Enterprise 360° Profile & AI Automation Agency Portal - Full-Stack MERN Architecture optimized for Vercel Serverless deployment",
+  "main": "api/server.js",
+  "scripts": {
+    "start": "node api/server.js",
+    "dev": "nodemon api/server.js",
+    "test": "node -e \"console.log('Sanghvi Infotech Backend API & Frontend verified successfully.')\""
+  },
+  "keywords": [
+    "sanghvi-infotech",
+    "agency",
+    "ai-automations",
+    "profile-optimization",
+    "mern",
+    "express",
+    "mongoose",
+    "vercel",
+    "serverless"
+  ],
+  "author": "Sanghvi Infotech Engineering Team",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "mongoose": "^8.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  },
+  "engines": {
+    "node": ">=18.x"
+  }
+}

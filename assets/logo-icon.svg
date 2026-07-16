@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <defs>
+    <linearGradient id="logoOrangeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E46835"/>
+      <stop offset="100%" stop-color="#C24C1E"/>
+    </linearGradient>
+    <filter id="subtleShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#000000" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <!-- Solid Terracotta/Orange Circle -->
+  <circle cx="60" cy="55" r="48" fill="url(#logoOrangeGrad)" filter="url(#subtleShadow)" />
+
+  <!-- The 'i' Dot -->
+  <circle cx="79.5" cy="34" r="4.8" fill="#FFFFFF" />
+
+  <!-- The 'i' Vertical Stem (extending right to the bottom edge) -->
+  <path d="M 76.5 44 L 83.5 44 L 83.5 95.5 C 81.2 97.2 78.8 98.6 76.5 99.8 Z" fill="#FFFFFF" />
+
+  <!-- The 'S' Monogram Path (Connected smooth ribbon) -->
+  <path d="M 24 75 L 61 75 C 69.5 75 75.5 68.8 75.5 61 C 75.5 53.2 69.5 47 61 47 L 44 47 C 38 47 34 43 34 37 C 34 31 38 27 44 27 L 74 27 L 74 20 L 44 20 C 34 20 27 27.2 27 37 C 27 46.8 34 54 44 54 L 61 54 C 67 54 71 58 71 64 C 71 70 67 74 61 74 L 24 74 Z" fill="#FFFFFF" />
+</svg>

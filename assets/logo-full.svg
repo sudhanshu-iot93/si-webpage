@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 120">
+  <defs>
+    <linearGradient id="logoOrangeGradFull" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E46835"/>
+      <stop offset="100%" stop-color="#C24C1E"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Circle Monogram Icon -->
+  <g transform="translate(0, 5)">
+    <circle cx="55" cy="55" r="48" fill="url(#logoOrangeGradFull)" />
+    <circle cx="74.5" cy="34" r="4.8" fill="#FFFFFF" />
+    <path d="M 71.5 44 L 78.5 44 L 78.5 95.5 C 76.2 97.2 73.8 98.6 71.5 99.8 Z" fill="#FFFFFF" />
+    <path d="M 19 75 L 56 75 C 64.5 75 70.5 68.8 70.5 61 C 70.5 53.2 64.5 47 56 47 L 39 47 C 33 47 29 43 29 37 C 29 31 33 27 39 27 L 69 27 L 69 20 L 39 20 C 29 20 22 27.2 22 37 C 22 46.8 29 54 39 54 L 56 54 C 62 54 66 58 66 64 C 66 70 62 74 56 74 L 19 74 Z" fill="#FFFFFF" />
+  </g>
+
+  <!-- Brand Text -->
+  <text x="120" y="65" font-family="'Outfit', 'Montserrat', 'Segoe UI', sans-serif" font-size="32" font-weight="900" fill="#E46835" letter-spacing="1">SANGHVI</text>
+  <text x="120" y="94" font-family="'Outfit', 'Montserrat', 'Segoe UI', sans-serif" font-size="24" font-weight="700" fill="#FFFFFF" letter-spacing="2">INFOTECH</text>
+</svg>
