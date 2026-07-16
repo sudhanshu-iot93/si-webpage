@@ -3,7 +3,37 @@
  * Main JavaScript Controller & Interactive Simulation Engine
  */
 
+// Theme Management System
+function initTheme() {
+  const savedTheme = localStorage.getItem('si_theme') || 'light';
+  document.documentElement.setAttribute('data-theme', savedTheme);
+  updateThemeIcon(savedTheme);
+}
+
+function toggleTheme() {
+  const currentTheme = document.documentElement.getAttribute('data-theme') || 'light';
+  const newTheme = currentTheme === 'light' ? 'dark' : 'light';
+  document.documentElement.setAttribute('data-theme', newTheme);
+  localStorage.setItem('si_theme', newTheme);
+  updateThemeIcon(newTheme);
+}
+
+function updateThemeIcon(theme) {
+  const lightIcon = document.querySelector('.light-icon');
+  const darkIcon = document.querySelector('.dark-icon');
+  if (lightIcon && darkIcon) {
+    if (theme === 'light') {
+      lightIcon.style.display = 'none';
+      darkIcon.style.display = 'inline-block';
+    } else {
+      lightIcon.style.display = 'inline-block';
+      darkIcon.style.display = 'none';
+    }
+  }
+}
+
 document.addEventListener('DOMContentLoaded', () => {
+  initTheme();
   // 1. Initialize Lucide Icons
   if (typeof lucide !== 'undefined') {
     lucide.createIcons();
