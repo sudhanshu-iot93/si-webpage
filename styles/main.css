@@ -557,6 +557,7 @@ h1, h2, h3, h4, h5, h6 {
   gap: 1rem;
   flex-wrap: wrap;
   margin-bottom: 3.5rem;
+  touch-action: pan-y;
 }
 
 .tab-btn {
@@ -870,6 +871,7 @@ h1, h2, h3, h4, h5, h6 {
   gap: 0.5rem;
   overflow-x: auto;
   scrollbar-width: none;
+  touch-action: pan-y;
 }
 
 .prompt-chip {
@@ -1149,6 +1151,7 @@ h1, h2, h3, h4, h5, h6 {
   cursor: pointer;
   transition: var(--transition);
   user-select: none;
+  touch-action: pan-y;
 }
 
 .chk-label:hover {
@@ -1256,7 +1259,7 @@ h1, h2, h3, h4, h5, h6 {
 /* Multi-Step Lead Capture & Consultation Form */
 .audit-section {
   position: relative;
-  overflow: hidden;
+  overflow: visible;
 }
 
 .audit-card {
@@ -1267,6 +1270,7 @@ h1, h2, h3, h4, h5, h6 {
   box-shadow: 0 30px 80px rgba(0, 0, 0, 0.7);
   position: relative;
   z-index: 1;
+  overflow: visible;
 }
 
 .audit-grid {
